@@ -7,6 +7,8 @@ The project uses cross-validation and pipeline-based preprocessing. Model compar
 
 ## 📌 Project Overview
 
+> This is an educational machine-learning project. Predictions are not a medical diagnosis and must not be used for clinical decisions.
+
 The goal of this project is to predict whether a patient has diabetes based on medical measurements such as glucose level, BMI, age, etc.
 
 Key characteristics of this project:
@@ -15,7 +17,7 @@ Key characteristics of this project:
 - Proper cross-validation
 - Multiple models compared fairly
 - Best model selected using **F1-score**
-- Hyperparameter tuning applied only to the winning model
+- A separate script performs MLP hyperparameter tuning
 - Final model saved for real-world usage
 
 ---
@@ -105,7 +107,7 @@ Before training, the dataset is explored and visualized to understand feature di
 - Pairplot of key features
 - Class distribution  
 
-**Sample visualizations (auto-saved in `plots/` folder):**
+**Sample visualizations (auto-saved in ``figures/plots/` folder):**
 
 <img src="figures/plots/histograms.png" alt="Feature distributions (Histogram / KDE)" style="width:200px; height:auto;">
 
