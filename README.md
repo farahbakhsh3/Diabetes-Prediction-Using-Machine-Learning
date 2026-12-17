@@ -18,7 +18,7 @@ Key characteristics of this project:
 - Multiple models compared fairly
 - Best model selected using **F1-score**
 - A separate script performs MLP hyperparameter tuning
-- Final model saved for real-world usage
+- Final model artifact saved to `models/best_model.joblib` for further experimentation
 
 ---
 
@@ -107,7 +107,7 @@ Before training, the dataset is explored and visualized to understand feature di
 - Pairplot of key features
 - Class distribution  
 
-**Sample visualizations (auto-saved in ``figures/plots/` folder):**
+**Sample visualizations (auto-saved in the `figures/plots/` folder):**
 
 <img src="figures/plots/histograms.png" alt="Feature distributions (Histogram / KDE)" style="width:200px; height:auto;">
 
